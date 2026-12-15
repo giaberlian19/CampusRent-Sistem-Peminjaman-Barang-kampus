@@ -1,0 +1,16 @@
+# NetBeans
+/nbproject/private/
+/build/
+/dist/
+/nbbuild/
+/nbdist/
+
+# Java
+*.class
+
+# IDE
+.idea/
+.vscode/
+
+# Environment
+.env
