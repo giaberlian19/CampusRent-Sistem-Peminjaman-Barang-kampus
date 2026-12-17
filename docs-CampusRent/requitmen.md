@@ -1,11 +1,20 @@
 # System Requirements
 
-## 1. Functional Requirements
-- User dapat melakukan login.
-- Admin dapat mengelola produk.
-- User dapat melihat data produk.
+## 1. Tujuan
+1. Mempermudah proses peminjaman dan pengembalian barang kampus.
+2. Mempermudah pengelolaan data inventaris barang.
+3. Memantau ketersediaan dan status barang.
+4. Mengurangi kesalahan pencatatan transaksi.
+5. Menerapkan konsep Pemrograman Berorientasi Objek menggunakan Java.
 
-## 2. Non-Functional Requirements
-- Sistem memiliki autentikasi.
-- Sistem mudah digunakan.
-- Database tersimpan dengan aman.
+## 1.2 Manfaat 
+1. Bagi Mahasiswa: Mempermudah peminjaman barang untuk kebutuhan akademik.
+2. Bagi Petugas: Mempermudah pengelolaan inventaris dan transaksi peminjaman.
+3. Bagi Kampus: Meningkatkan keteraturan administrasi fasilitas kampus.
+4. Bagi Pengembang: Menambah pengalaman dalam menerapkan konsep PBO menggunakan Java
+
+|   Aktor | Peran |
+|---|---|
+|Mahasiswa | Melihat barang, mengajukan peminjaman, melihat riwayat|
+|Petugas | Menyetujui/menolak peminjaman, mencatat pengembalian|
+|Admin | Mengelola data barang, kategori, dan akun pengguna|
