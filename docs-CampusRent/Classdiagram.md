@@ -37,7 +37,7 @@ Berikut daftar class yang digunakan dalam sistem CampusRent.
 
 | No | Class | Type | Description |
 |---|---|---|---|
-| 1 | Authenticatable | Interface | Mendefinisikan kontrak login dan logout. |
+| 1 | Auth | Interface | Mendefinisikan kontrak login dan logout. |
 | 2 | Pengguna | Abstract Class | Class induk untuk seluruh pengguna sistem. |
 | 3 | Mahasiswa | Concrete Class | Mengelola aktivitas peminjaman oleh mahasiswa. |
 | 4 | Petugas | Concrete Class | Mengelola persetujuan dan pengembalian barang. |
