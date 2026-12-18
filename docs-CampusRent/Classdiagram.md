@@ -58,17 +58,20 @@ Class Diagram CampusRent menggambarkan hubungan inheritance, interface, dan asso
 classDiagram
     class Authenticatable {
         <<interface>>
-        +login()
-        +logout()
+        +login(username: String, password: String)boolean
+        +logout()void
     }
 
     class Pengguna {
         <<abstract>>
-        #id
+        #String IdPengguna
         #nama
         #email
         #password
-        +getInfoPengguna()
+        +Pengguna(idPengguna String, nama String, email String  password String)
+        +getIdPengguna()String
+        +setIdPengguna(idPengguna String)void
+        
     }
 
     class Mahasiswa {
