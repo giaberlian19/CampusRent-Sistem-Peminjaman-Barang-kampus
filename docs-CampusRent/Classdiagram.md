@@ -2,30 +2,6 @@
 ##CampusRent - Sistem peminjaman Barang dan Alat Kampus
 
 ## 1. Overview
-Class Diagram merupakan diagram UML yang menggambarkan struktur sistem CampusRent, termasuk class, atribut, method, serta hubungan antar-class.
-
-Sistem CampusRent menerapkan konsep Object-Oriented Programming (OOP) menggunakan bahasa pemrograman Java.
-
-## 2.Class List
-|   no  |   Clas    |   Type    |   Description |
-|   1   |   Authenticatable |   interface   |   Mendefinisikan kontrak login dan logout |
-|   2   |   Pengguna |  Abstract Class |    class induk untuk seluruh pengguna sistem |
-|   3   |   Mahasiswa   |   Concrete Class  | Mengelola aktivitas peminjaman oleh mahasiswa |
-|   4   | Petugas   | Concrete Class | mengelola persetujuan dan pengembalian barang |
-|   5   | Admin | Concrete Class | Mengelola barang, kategori, dan akun pengguna |
-|   6   | barang | Concrete Class | menyimpan informasi barang dan ketersediaanya |
-|   7   | kategori | Concrete Class | Mengelola Barang berdasarkan Kategori |
-|   8   | Peminjaman | Abstract Class | Class Induk untuk proses peminjaman |
-|   9   |   PeminjamanBarang | Concrete Class | mengelola Transaksi peminjaman barang |
-|   10  | Pengembalian | Concrete Class | mengelola proses pengembalian barang |
-|   11  | Denda | Concrete Class | Menghitung dan mencatat denda keterlambatan |
-|   12  | Laporan | Concrete Class | Menghasilkan laporan aktivitas peminjaman |
-
-## 3. Class diagram
-# Class Diagram
-## CampusRent – Sistem Peminjaman Barang dan Alat Kampus
-
-## 1. Overview
 
 Class Diagram merupakan diagram UML yang menggambarkan struktur sistem CampusRent, termasuk class, atribut, method, serta hubungan antar-class.
 
